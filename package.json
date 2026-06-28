@@ -1,0 +1,2 @@
+{ "name": "orchestrator-bench", "module": "src/index.ts", "type": "module", "private": true,
+  "devDependencies": { "@types/bun": "latest" } }
