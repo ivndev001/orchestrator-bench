@@ -1,2 +1,2 @@
 { "compilerOptions": { "target": "ESNext", "module": "ESNext", "moduleResolution": "bundler",
-  "strict": true, "types": ["bun-types"], "noEmit": true } }
+  "strict": true, "types": ["bun-types"], "noEmit": true, "allowImportingTsExtensions": true } }
