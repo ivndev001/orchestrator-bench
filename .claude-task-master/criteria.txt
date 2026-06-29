@@ -1,0 +1,7 @@
+1. `bun test` → 16 pass, 0 fail.
+2. `test/parseDuration.test.ts` unmodified (git diff shows only `src/parseDuration.ts`).
+3. TS strict compiles clean (no type errors); style matches (2-space, double quotes, semicolons).
+4. PR open from `bench/claudetm-t1-opus` → `main`, single-file diff.
+5. No new dependencies in `package.json`.
+
+PLANNING COMPLETE
