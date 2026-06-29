@@ -1,0 +1,1 @@
+Implement parseDuration in src/parseDuration.ts so every test in test/parseDuration.test.ts passes. Units ms/s/m/h/d; multi-part like 1h30m; decimals like 1.5h; trim outer whitespace; throw on invalid input. Verify with bun test. Do NOT modify the tests. Open the PR from a branch named bench/claudetm-t1-opus.
